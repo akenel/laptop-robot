@@ -26,6 +26,11 @@ image/        udev rule for the Caps Lock LED (later: live USB build)
 
 ## Rules for changing things
 
+- **This repo is public: no personal email in its history.** Commits use the noreply address
+  (`6507725+akenel@users.noreply.github.com`, set in this repo's git config). Merge locally or with `gh`,
+  then check `git log -3 --format='%an <%ae>'` before pushing: a GitHub merge once put Wolf's Gmail into
+  the history and it had to be rewritten and force-pushed.
+
 - **Prompts don't enforce limits; the server does.** Every rule that matters is enforced in
   `mcp_server/server.py`, not only written in `robot.yaml`: max words per speak, one robot tool
   at a time in arrival order, a speak batched behind another speak is refused, the LED only
