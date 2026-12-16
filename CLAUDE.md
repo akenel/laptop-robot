@@ -27,8 +27,8 @@ image/        udev rule for the Caps Lock LED (later: live USB build)
 ## Rules for changing things
 
 - **This repo is public: no personal email in its history.** Commits use the noreply address
-  (`6507725+akenel@users.noreply.github.com`, set in this repo's git config). Merge locally or with `gh`,
-  then check `git log -3 --format='%an <%ae>'` before pushing: a GitHub merge once put Wolf's Gmail into
+  (`6507725+akenel@users.noreply.github.com`, set in this repo's git config). Merge locally (`git merge` + push), not on GitHub:
+  the button and `gh pr merge` merge on GitHub's side with the account's email. Then check `git log -3 --format='%an <%ae>'` before pushing: a GitHub merge once put Wolf's Gmail into
   the history and it had to be rewritten and force-pushed.
 
 - **Prompts don't enforce limits; the server does.** Every rule that matters is enforced in
